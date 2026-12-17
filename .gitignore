@@ -1,0 +1,9 @@
+.venv/
+myenv/
+.env
+__pycache__/
+*.pyc
+.vscode/
+.idea/
+.streamlit/secrets.toml
+customers.db
