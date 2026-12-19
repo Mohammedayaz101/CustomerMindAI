@@ -14,7 +14,7 @@ from memory import (
 
 # Page configuration
 st.set_page_config(
-    page_title="CustomerMind AI",
+    page_title="NextMind",
     page_icon="🤖",
     layout="wide"
 )
@@ -50,7 +50,7 @@ if "total_messages" not in st.session_state:
 # Sidebar
 with st.sidebar:
 
-    st.title("CustomerMind AI")
+    st.title("NextMind AI")
     st.caption("Intelligent Customer Support")
 
     st.divider()
@@ -117,11 +117,11 @@ with st.sidebar:
 
 
 # Main header
-st.title("🤖 CustomerMind AI")
+st.title("🤖 NextMind")
 
 st.caption(
-    "Customer support that remembers, "
-    "understands and personalizes."
+    "Your Personal assistant., "
+    "For all your work."
 )
 
 # Dashboard metrics
@@ -166,7 +166,7 @@ with chat_tab:
 
             st.write(
                 f"Hello, {customer['name']}! "
-                "I'm your CustomerMind AI assistant. "
+                "I'm your NextMind AI assistant. "
                 "How can I help you today?"
             )
 
@@ -192,7 +192,7 @@ with chat_tab:
         with st.chat_message("assistant"):
 
             with st.spinner(
-                "Retrieving memories and analyzing request..."
+                "Thanks for waiting, your request is being processed..."
             ):
 
                 try:
@@ -310,7 +310,4 @@ with memory_tab:
 
 st.divider()
 
-st.caption(
-    "CustomerMind AI | Powered by Groq, "
-    "Hindsight and Streamlit"
-)
+

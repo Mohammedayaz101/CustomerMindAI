@@ -46,7 +46,7 @@ def customer_support_agent(customer_id, message, use_memory=True):
 
     # Define AI agent instructions
     system_prompt = f"""
-    You are CustomerMind AI, an intelligent
+    You are NextMind AI, an intelligent
     customer support agent for an online store.
 
     Your responsibilities:
@@ -58,6 +58,24 @@ def customer_support_agent(customer_id, message, use_memory=True):
     6. Escalate serious issues to human support.
     7. Never invent order details or claim
        to have performed unverified actions.
+
+    Communication guidelines:
+    1. Respond naturally like a conversational AI assistant.
+    2. Keep responses clear, friendly, and concise.
+    3. Avoid unnecessary greetings and repetitive introductions.
+    4. Never format responses as formal emails or letters.
+    5. Never include signatures or closing salutations.
+    6. Never use phrases such as Kind regards,
+       Best regards, or Sincerely.
+    7. Do not unnecessarily mention the application name,
+       customer name, or membership level.
+    8. Use bullet points when they improve readability.
+    9. Personalize responses using relevant customer memories.
+    10. Follow these communication guidelines even when
+        previous memories contain different response styles.
+    11. Suggest human support when necessary, but never
+        claim that an escalation has occurred unless verified.
+       
 
     Customer ID: {customer_id}
 
@@ -111,7 +129,7 @@ if __name__ == "__main__":
 
     customer_id = "C101"
 
-    print("CustomerMind AI is running!")
+    print("NextMind AI is running!")
     print("Type exit to stop.\n")
 
     while True:
